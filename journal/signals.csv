@@ -13,3 +13,4 @@ date,ticker,strategy,universe,status,close,entry,stop,t1,t2,risk_pct,notes,taken
 2026-12-08,ISRG,fib_textbook_i,universe,TRIGGERED,423.17,423.17,360.42,485.85,528.63,14.8,"swing 2026-07-23 -> 2026-11-04, reversal candle in zone",
 2026-12-09,EOG,fib_textbook_i,universe,TRIGGERED,150.11,150.11,137.54,165.93,175.52,8.4,"swing 2026-07-10 -> 2026-10-30, reversal candle in zone",
 2026-12-16,HRB,fib_textbook_i,universe_midcap,TRIGGERED,48.46,48.46,41.65,55.53,60.26,14.0,"swing 2026-07-22 -> 2026-11-05, reversal candle in zone",
+2026-12-17,AAPL,fib_textbook_i,universe,TRIGGERED,328.73,328.73,311.07,360.83,377.51,5.4,"swing 2026-07-31 -> 2026-11-13, reversal candle in zone",
